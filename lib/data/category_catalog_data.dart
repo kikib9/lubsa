@@ -1,0 +1,198 @@
+import '../models/clothing_item.dart';
+
+class CategoryCatalogData {
+  static final List<ClothingItem> products = [
+    // DRESSES
+    ClothingItem(
+      id: 'dress_1',
+      name: 'Elegant Satin Dress',
+      category: 'Dresses',
+      image: 'assets/catalog/dresses/elegant_satin_dress.png',
+      color: 'Champagne',
+      season: 'All Seasons',
+      description:
+          'A luxurious satin dress with an elegant feminine silhouette.',
+    ),
+    ClothingItem(
+      id: 'dress_2',
+      name: 'Floral Summer Dress',
+      category: 'Dresses',
+      image: 'assets/catalog/dresses/floral_summer_dress.png',
+      color: 'Pink',
+      season: 'Summer',
+      description: 'A delicate floral dress perfect for sunny days.',
+    ),
+    ClothingItem(
+      id: 'dress_3',
+      name: 'Classic Black Dress',
+      category: 'Dresses',
+      image: 'assets/catalog/dresses/classic_black_dress.png',
+      color: 'Black',
+      season: 'All Seasons',
+      description: 'A timeless black dress for elegant occasions.',
+    ),
+    ClothingItem(
+      id: 'dress_4',
+      name: 'Soft Mauve Dress',
+      category: 'Dresses',
+      image: 'assets/catalog/dresses/soft_mauve_dress.png',
+      color: 'Mauve',
+      season: 'Spring',
+      description: 'A soft mauve dress with a graceful modern design.',
+    ),
+
+    // TOPS
+    ClothingItem(
+      id: 'top_1',
+      name: 'Silk White Blouse',
+      category: 'Tops',
+      image: 'assets/catalog/tops/silk_white_blouse.png',
+      color: 'White',
+      season: 'All Seasons',
+      description: 'A refined white blouse with a luxurious silk finish.',
+    ),
+    ClothingItem(
+      id: 'top_2',
+      name: 'Mauve Satin Top',
+      category: 'Tops',
+      image: 'assets/catalog/tops/mauve_satin_top.png',
+      color: 'Mauve',
+      season: 'Autumn',
+      description: 'A stylish satin top in a beautiful mauve shade.',
+    ),
+    ClothingItem(
+      id: 'top_3',
+      name: 'Beige Knit Sweater',
+      category: 'Tops',
+      image: 'assets/catalog/tops/beige_knit_sweater.png',
+      color: 'Beige',
+      season: 'Winter',
+      description: 'A cozy knit sweater with a timeless neutral look.',
+    ),
+    ClothingItem(
+      id: 'top_4',
+      name: 'Classic Black Shirt',
+      category: 'Tops',
+      image: 'assets/catalog/tops/classic_black_shirt.png',
+      color: 'Black',
+      season: 'All Seasons',
+      description: 'A classic shirt suitable for everyday styling.',
+    ),
+
+    // PANTS
+    ClothingItem(
+      id: 'pants_1',
+      name: 'Beige Wide Leg Pants',
+      category: 'Pants',
+      image: 'assets/catalog/pants/beige_wide_leg_pants.png',
+      color: 'Beige',
+      season: 'All Seasons',
+      description: 'Elegant wide-leg trousers with a flattering fit.',
+    ),
+    ClothingItem(
+      id: 'pants_2',
+      name: 'Classic Black Trousers',
+      category: 'Pants',
+      image: 'assets/catalog/pants/classic_black_trousers.png',
+      color: 'Black',
+      season: 'All Seasons',
+      description: 'Versatile black trousers for a polished outfit.',
+    ),
+    ClothingItem(
+      id: 'pants_3',
+      name: 'Cream Straight Pants',
+      category: 'Pants',
+      image: 'assets/catalog/pants/cream_straight_pants.png',
+      color: 'Cream',
+      season: 'Spring',
+      description: 'Minimal straight-leg trousers in a soft cream tone.',
+    ),
+
+    // SHOES
+    ClothingItem(
+      id: 'shoes_1',
+      name: 'White Classic Sneakers',
+      category: 'Shoes',
+      image: 'assets/catalog/shoes/white_classic_sneakers.png',
+      color: 'White',
+      season: 'All Seasons',
+      description: 'Clean and comfortable sneakers for daily outfits.',
+    ),
+    ClothingItem(
+      id: 'shoes_2',
+      name: 'Nude Elegant Heels',
+      category: 'Shoes',
+      image: 'assets/catalog/shoes/nude_elegant_heels.png',
+      color: 'Nude',
+      season: 'All Seasons',
+      description: 'Elegant nude heels that complement any formal look.',
+    ),
+    ClothingItem(
+      id: 'shoes_3',
+      name: 'Black Leather Loafers',
+      category: 'Shoes',
+      image: 'assets/catalog/shoes/black_leather_loafers.png',
+      color: 'Black',
+      season: 'Autumn',
+      description: 'Sophisticated leather loafers with a modern finish.',
+    ),
+
+    // BAGS
+    ClothingItem(
+      id: 'bag_1',
+      name: 'Classic Beige Handbag',
+      category: 'Bags',
+      image: 'assets/catalog/bags/classic_beige_handbag.png',
+      color: 'Beige',
+      season: 'All Seasons',
+      description: 'A timeless handbag with an elegant structured design.',
+    ),
+    ClothingItem(
+      id: 'bag_2',
+      name: 'Black Luxury Shoulder Bag',
+      category: 'Bags',
+      image: 'assets/catalog/bags/black_shoulder_bag.png',
+      color: 'Black',
+      season: 'All Seasons',
+      description: 'A chic shoulder bag for everyday sophistication.',
+    ),
+    ClothingItem(
+      id: 'bag_3',
+      name: 'Mauve Mini Bag',
+      category: 'Bags',
+      image: 'assets/catalog/bags/mauve_mini_bag.png',
+      color: 'Mauve',
+      season: 'Spring',
+      description: 'A delicate mini bag in a beautiful dusty mauve shade.',
+    ),
+
+    // ACCESSORIES
+    ClothingItem(
+      id: 'accessory_1',
+      name: 'Golden Minimal Necklace',
+      category: 'Accessories',
+      image: 'assets/catalog/accessories/golden_necklace.png',
+      color: 'Gold',
+      season: 'All Seasons',
+      description: 'A delicate golden necklace for a refined finishing touch.',
+    ),
+    ClothingItem(
+      id: 'accessory_2',
+      name: 'Pearl Earrings',
+      category: 'Accessories',
+      image: 'assets/catalog/accessories/pearl_earrings.png',
+      color: 'Pearl White',
+      season: 'All Seasons',
+      description: 'Elegant pearl earrings with a timeless feminine style.',
+    ),
+    ClothingItem(
+      id: 'accessory_3',
+      name: 'Classic Beige Sunglasses',
+      category: 'Accessories',
+      image: 'assets/catalog/accessories/beige_sunglasses.png',
+      color: 'Beige',
+      season: 'Summer',
+      description: 'Stylish sunglasses that complete a modern look.',
+    ),
+  ];
+}
