@@ -23,3 +23,9 @@ flutter:
   assets:
     - assets/images/
     - assets/catalog/
+    - assets/catalog/accessories/
+    - assets/catalog/bags/
+    - assets/catalog/dresses/
+    - assets/catalog/pants/
+    - assets/catalog/shoes/
+    - assets/catalog/tops/
